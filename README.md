@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+i'm a brazilian high school student that's slowly learning how to code :). i love horror stories and indie games, and someday i'll be making my own (i promise)
 <!--
 **miktg/miktg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
