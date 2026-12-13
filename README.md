@@ -1,4 +1,6 @@
-![waiting for something to happen?](https://i.pinimg.com/736x/04/c1/3b/04c13b4737c2038caa908eda2be6795e.jpg)
+![](https://i.pinimg.com/originals/68/ca/f1/68caf119a7be25f3d99b5647b19bc9a3.gif)
+
+---
 
 ## Hi there 👋
 
