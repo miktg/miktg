@@ -1,4 +1,6 @@
-<img src="https://i.pinimg.com/originals/75/37/fc/7537fcc63babf246b2ad52936e53d356.gif" alt="Descrição" align="left" width="200" /> | "Eu me acostumei a amar segredos. Parecem ser o que pode tornar a vida moderna misteriosa ou fantástica para nós"|
+![](https://i.pinimg.com/originals/75/37/fc/7537fcc63babf246b2ad52936e53d356.gif)
+
+"Eu me acostumei a amar segredos. Parecem ser o que pode tornar a vida moderna misteriosa ou fantástica para nós"|
 
 > O retrato de Dorian Gray, Oscar Wilde
 
