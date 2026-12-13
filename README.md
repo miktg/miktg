@@ -1,3 +1,5 @@
+![waiting for something to happen?](https://i.pinimg.com/736x/04/c1/3b/04c13b4737c2038caa908eda2be6795e.jpg)
+
 ## Hi there 👋
 
 i'm a brazilian high school student that's slowly learning how to code :). i love horror stories and indie games, and someday i'll be making my own (i promise)
