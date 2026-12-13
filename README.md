@@ -1,4 +1,6 @@
-![](https://i.pinimg.com/originals/75/37/fc/7537fcc63babf246b2ad52936e53d356.gif)
+<p align="center">
+  <img src ="./blinkiesCafe-df.gif" />
+</p>
 
 "Eu me acostumei a amar segredos. Parecem ser o que pode tornar a vida moderna misteriosa ou fantástica para nós"|
 
