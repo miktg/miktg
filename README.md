@@ -2,15 +2,16 @@
   <img src ="./blinkiesCafe-df.gif" />
 </p>
 
-"Eu me acostumei a amar segredos. Parecem ser o que pode tornar a vida moderna misteriosa ou fantástica para nós"|
+## *Hello World! ✨*
 
-> O retrato de Dorian Gray, Oscar Wilde
+> ### A little bit about me:
 
----
+<img
+- 🏫 High School Student at Recife's Military School
+- 👾 Developer and Competitive Programming Enthusiastic
+- 🎨 Artist at Free Time
+- 🥇 Multi medalist at Math and Coding Olympiads
 
-## Hi there 👋
-
-i'm a brazilian high school student that's slowly learning how to code :). i love horror stories and indie games, and someday i'll be making my own (i promise)
 <!--
 **miktg/miktg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
