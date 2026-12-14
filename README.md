@@ -2,15 +2,19 @@
   <img src ="./blinkiesCafe-df.gif" />
 </p>
 
-## *Hello World! ✨*
+## *Hello World! (>w<)*
 
-> ### A little bit about me:
+<img align="right" src="https://i.pinimg.com/originals/68/ca/f1/68caf119a7be25f3d99b5647b19bc9a3.gif" max-width: />
 
-<img
-- 🏫 High School Student at Recife's Military School
-- 👾 Developer and Competitive Programming Enthusiastic
-- 🎨 Artist at Free Time
-- 🥇 Multi medalist at Math and Coding Olympiads
+- 🏫 High School Student at Recife's Military School<br>
+- 💻 Part of the [Behring Academy Project](https://behring.academy/)<br>
+- 👾 Developer and Competitive Programming Enthusiastic<br>
+- 🎨 Artist at Free Time<br>
+- 🥇 Multi medalist at Math and Coding Olympiads<br>
+- 🦇 Horror Media Fan<br><br>
+
+> ### *I'm gonna succeed because i'm crazy*
+
 
 <!--
 **miktg/miktg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
