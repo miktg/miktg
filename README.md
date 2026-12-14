@@ -4,7 +4,7 @@
 
 ## *Hello World! (>w<)*
 
-<img align="right" src="https://i.pinimg.com/originals/68/ca/f1/68caf119a7be25f3d99b5647b19bc9a3.gif" max-width: />
+<img src="https://i.pinimg.com/originals/6d/4e/47/6d4e472cc7ee4c164fd6768741243569.gif"  />
 
 - 🏫 High School Student at Recife's Military School<br>
 - 💻 Part of the [Behring Academy Project](https://behring.academy/)<br>
